@@ -1,0 +1,259 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* 상단 바 */
+.top-header {
+  height: 56px;
+  background-color: #161b22;
+  border-bottom: 1px solid #2d3540;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  flex-shrink: 0;
+}
+
+.project-title {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge {
+  font-size: 11px;
+  background-color: #1e3a5f;
+  color: #7cc4fa;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reset-button {
+  background-color: #21262d;
+  color: #c9d1d9;
+  border: 1px solid #30363d;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.reset-button:hover {
+  background-color: #30363d;
+}
+
+.save-button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  opacity: 0.55;
+}
+
+/* 메인 작업 영역 */
+.main-workspace {
+  display: flex;
+  flex: 1;
+  height: calc(100vh - 56px);
+  overflow: hidden;
+}
+
+/* 왼쪽 디자인 조절 패널 */
+.control-panel {
+  width: 360px;
+  background-color: #12161c;
+  border-right: 1px solid #2d3540;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.control-panel::-webkit-scrollbar {
+  width: 6px;
+}
+
+.control-panel::-webkit-scrollbar-thumb {
+  background-color: #2d3540;
+  border-radius: 3px;
+}
+
+/* 아코디언 섹션 */
+.accordion-section {
+  background-color: #191f28;
+  border: 1px solid #28303d;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.accordion-header {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 13px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #e6edf3;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.15s;
+}
+
+.accordion-header:hover {
+  background-color: #212834;
+}
+
+.accordion-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.accordion-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #1e3a5f;
+  color: #7cc4fa;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.accordion-arrow {
+  font-size: 11px;
+  color: #8b949e;
+}
+
+.accordion-body {
+  padding: 4px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  border-top: 1px solid #232a35;
+}
+
+/* 개별 컨트롤 요소 */
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.control-row-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.control-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12.5px;
+  color: #cbd5e1;
+}
+
+.control-value {
+  font-size: 11.5px;
+  color: #7cc4fa;
+  font-variant-numeric: tabular-nums;
+}
+
+.text-input,
+.select-input {
+  width: 100%;
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 9px 11px;
+  color: #f9fafb;
+  font-size: 13.5px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.text-input {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.text-input:focus,
+.select-input:focus {
+  border-color: #3b82f6;
+}
+
+.range-slider {
+  width: 100%;
+  accent-color: #3b82f6;
+  cursor: pointer;
+  height: 5px;
+}
+
+/* 카메라 퀵 프리셋 버튼 */
+.quick-btn-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.quick-btn {
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  color: #cbd5e1;
+  border-radius: 6px;
+  padding: 7px 6px;
+  font-size: 11.5px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.quick-btn:hover {
+  border-color: #3b82f6;
+  color: #ffffff;
+}
+
+/* 오른쪽 3D 미리보기 영역 */
+.canvas-wrapper {
+  flex: 1;
+  position: relative;
+}
+
+.guide-overlay {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background-color: rgba(18, 22, 28, 0.8);
+  backdrop-filter: blur(6px);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: #e5e7eb;
+  pointer-events: none;
+}
